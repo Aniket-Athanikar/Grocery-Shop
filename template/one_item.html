@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    <table class="col-sm-10" border="1px">
+        <tr>
+            <th>Product_id</th>
+            <th>title</th>
+            <th>Description</th>
+            <th>price</th>
+        </tr>
+
+        <tr>
+            <td>{{items.product_id}}</td>
+            <td>{{items.title}}</td>
+            <td>{{items.description}}</td>
+            <td>{{items.price}}</td>
+        </tr>
+    </table>
+    <br><br><br>
+
+    <a href="deleteitem/{{items.product_id}}"><button type ="submit">delete</button></a>
+</div>
+{% endblock %}
